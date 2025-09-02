@@ -1,0 +1,72 @@
+.App {
+  text-align: center;
+}
+
+.data {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 5px;
+  
+}
+
+.index{
+  color: white;
+  background-color: rgb(2, 180, 151);
+  padding: 10px;
+  width: 100%;
+ 
+}
+
+.table{
+  
+  border-collapse: collapse;
+  height: 60vh;
+  width: 90%;
+  margin-bottom: 10px;
+  text-align: left;
+  border-bottom: solid 2px rgb(2, 180, 151);;
+}
+
+.table tr {
+  border-bottom: 1px solid lightgrey;
+}
+
+button {
+
+  color:white;
+  background-color: rgb(2, 180, 151) ;
+  border: none;
+  border-radius: 5px;
+  
+  margin: 10px;
+  cursor: pointer;
+  
+}
+
+.btn1{
+
+  height: 30px;
+  width: 70px;
+}
+
+.btn2{
+
+  display: inline-block;
+  background-color: rgb(2, 180, 151);
+  color: white;
+  border-radius: 5px;
+   height: 30px;
+   line-height: 28px;
+    width: 40px;
+    text-align: center;
+} 
+
+.btn3{
+
+    height: 30px;
+    width: 50px;
+
+}
